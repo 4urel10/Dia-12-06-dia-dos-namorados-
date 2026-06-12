@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amor em Flor – Produtos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root { --rose:#C0394B; --blush:#F5D5DA; --petal:#FAF0F2; --gold:#C89B5A; --ink:#2A1A1E; --muted:#8C6B72; }
+    *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'DM Sans',sans-serif; background:var(--petal); color:var(--ink); }
+
+    nav {
+      background:var(--rose); display:flex; align-items:center;
+      justify-content:space-between; padding:0 32px; height:56px;
+      position:sticky; top:0; z-index:100;
+    }
+    .nav-logo { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.4rem; color:#fff; }
+    .nav-logo span { color:var(--gold); }
+    .nav-links { display:flex; gap:4px; list-style:none; }
+    .nav-links a {
+      color:#fff; text-decoration:none; font-size:0.85rem; font-weight:500;
+      padding:6px 16px; border-radius:100px; border:2px solid transparent; transition:0.2s;
+    }
+    .nav-links a:hover { background:rgba(255,255,255,0.18); border-color:rgba(255,255,255,0.4); }
+    .nav-links a.active { background:rgba(255,255,255,0.18); border-color:rgba(255,255,255,0.4); }
+
+    .prod-header { background:var(--rose); color:#fff; text-align:center; padding:44px 24px 32px; }
+    .prod-header h2 { font-family:'Cormorant Garamond',serif; font-size:2.4rem; font-style:italic; margin-bottom:8px; }
+    .prod-header p { opacity:0.85; font-size:0.9rem; }
+
+    .cat-title {
+      font-family:'Cormorant Garamond',serif; font-size:1.5rem;
+      padding:32px 32px 0; max-width:1080px; margin:0 auto;
+      display:flex; align-items:center; gap:10px;
+    }
+    .cat-title::after { content:''; flex:1; height:1px; background:var(--blush); margin-left:10px; }
+
+    .prod-grid {
+      display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+      gap:24px; padding:20px 32px 40px; max-width:1080px; margin:0 auto;
+    }
+    .prod-card {
+      background:#fff; border-radius:16px; overflow:hidden;
+      box-shadow:0 2px 8px rgba(192,57,75,0.07); transition:transform 0.2s,box-shadow 0.2s;
+    }
+    .prod-card:hover { transform:translateY(-4px); box-shadow:0 8px 24px rgba(192,57,75,0.13); }
+    .prod-emoji {
+      height:180px; display:flex; align-items:center; justify-content:center;
+      font-size:5.5rem; background:linear-gradient(135deg,var(--blush),#fff); transition:transform 0.3s;
+    }
+    .prod-card:hover .prod-emoji { transform:scale(1.07); }
+    .prod-info { padding:16px 18px 20px; overflow:hidden; }
+    .badge {
+      display:inline-block; background:var(--blush); color:var(--rose);
+      font-size:0.65rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;
+      padding:2px 9px; border-radius:100px; margin-bottom:8px;
+    }
+    .prod-name { font-family:'Cormorant Garamond',serif; font-size:1.2rem; margin-bottom:4px; }
+    .prod-desc { color:var(--muted); font-size:0.8rem; line-height:1.5; margin-bottom:12px; }
+    .prod-footer { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+    .prod-price { font-size:1.05rem; font-weight:600; color:var(--rose); white-space:nowrap; }
+    .btn-add {
+      background:var(--rose); color:#fff; border:none; border-radius:100px;
+      padding:7px 14px; font-size:0.78rem; font-weight:500; cursor:pointer;
+      white-space:nowrap; flex-shrink:0; transition:0.2s;
+    }
+    .btn-add:hover { background:#a82d3e; }
+
+    footer { background:var(--ink); color:rgba(255,255,255,0.45); text-align:center; padding:22px 24px; font-size:0.8rem; line-height:1.8; }
+    footer strong { color:#fff; }
+    .author { color:var(--gold); font-weight:500; }
+
+    @media(max-width:768px) {
+      nav { padding:0 14px; }
+      .nav-logo { font-size:1.15rem; }
+      .nav-links a { padding:5px 10px; font-size:0.78rem; }
+      .prod-grid { padding:16px 16px 36px; }
+      .cat-title { padding:24px 16px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Amor <span>em Flor</span> 🌹</div>
+  <ul class="nav-links">
+    <li><a href="inicio.html">Início</a></li>
+    <li><a href="produtos.html" class="active">Produtos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+<div class="prod-header">
+  <h2>Nossa Coleção</h2>
+  <p>Presentes cuidadosamente selecionados para cada tipo de amor</p>
+</div>
+
+<div class="cat-title">🌹 Flores</div>
+<div class="prod-grid">
+  <div class="prod-card">
+    <div class="prod-emoji">💐</div>
+    <div class="prod-info">
+      <span class="badge">Flores</span>
+      <p class="prod-name">Buquê de Rosas Premium</p>
+      <p class="prod-desc">24 rosas colombianas em papel kraft com fita de cetim.</p>
+      <div class="prod-footer"><span class="prod-price">R$ 149</span><button class="btn-add">Adicionar</button></div>
+    </div>
+  </div>
+  <div class="prod-card">
+    <div class="prod-emoji">🌷</div>
+    <div class="prod-info">
+      <span class="badge">Flores</span>
+      <p class="prod-name">Rosa Eterna em Cúpula</p>
+      <p class="prod-desc">Rosa natural preservada por até 3 anos. Um presente que não murcha.</p>
+      <div class="prod-footer"><span class="prod-price">R$ 189</span><button class="btn-add">Adicionar</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="cat-title">🍫 Doces</div>
+<div class="prod-grid">
+  <div class="prod-card">
+    <div class="prod-emoji">🍫</div>
+    <div class="prod-info">
+      <span class="badge">Doces</span>
+      <p class="prod-name">Caixa de Chocolates Belga</p>
+      <p class="prod-desc">20 bombons artesanais com recheios exclusivos.</p>
+      <div class="prod-footer"><span class="prod-price">R$ 89</span><button class="btn-add">Adicionar</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="cat-title">💎 Joias</div>
+<div class="prod-grid">
+  <div class="prod-card">
+    <div class="prod-emoji">📿</div>
+    <div class="prod-info">
+      <span class="badge">Joias</span>
+      <p class="prod-name">Colar Coração de Prata</p>
+      <p class="prod-desc">Pingente em prata 925 com zircônia. Inclui caixinha de veludo.</p>
+      <div class="prod-footer"><span class="prod-price">R$ 249</span><button class="btn-add">Adicionar</button></div>
+    </div>
+  </div>
+  <div class="prod-card">
+    <div class="prod-emoji">💍</div>
+    <div class="prod-info">
+      <span class="badge">Joias</span>
+      <p class="prod-name">Par de Pulseiras Duo</p>
+      <p class="prod-desc">Pulseiras de casal em aço inox dourado com iniciais.</p>
+      <div class="prod-footer"><span class="prod-price">R$ 179</span><button class="btn-add">Adicionar</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="cat-title">🧸 Pelúcia</div>
+<div class="prod-grid">
+  <div class="prod-card">
+    <div class="prod-emoji">🧸</div>
+    <div class="prod-info">
+      <span class="badge">Pelúcia</span>
+      <p class="prod-name">Urso Gigante de Pelúcia</p>
+      <p class="prod-desc">70 cm de pura fofura. Lavável e hipoalergênico.</p>
+      <div class="prod-footer"><span class="prod-price">R$ 119</span><button class="btn-add">Adicionar</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="cat-title">✨ Experiências</div>
+<div class="prod-grid">
+  <div class="prod-card">
+    <div class="prod-emoji">🥂</div>
+    <div class="prod-info">
+      <span class="badge">Experiências</span>
+      <p class="prod-name">Kit Jantar Romântico</p>
+      <p class="prod-desc">Espumante, taças personalizadas, velas e pétalas de rosa.</p>
+      <div class="prod-footer"><span class="prod-price">R$ 229</span><button class="btn-add">Adicionar</button></div>
+    </div>
+  </div>
+  <div class="prod-card">
+    <div class="prod-emoji">📷</div>
+    <div class="prod-info">
+      <span class="badge">Experiências</span>
+      <p class="prod-name">Álbum de Fotos Personalizado</p>
+      <p class="prod-desc">Capa em couro, 40 páginas. Conte a história de vocês.</p>
+      <div class="prod-footer"><span class="prod-price">R$ 139</span><button class="btn-add">Adicionar</button></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <strong>Amor em Flor</strong> · Todos os direitos reservados © 2025 · Feito com ♥<br/>
+  <span class="author">Aurelio Castellar-ucb</span>
+</footer>
+
+</body>
+</html>

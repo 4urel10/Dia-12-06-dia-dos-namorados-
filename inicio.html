@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amor em Flor – Início</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root { --rose:#C0394B; --blush:#F5D5DA; --petal:#FAF0F2; --gold:#C89B5A; --ink:#2A1A1E; --muted:#8C6B72; }
+    *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'DM Sans',sans-serif; background:var(--petal); color:var(--ink); }
+
+    nav {
+      background:var(--rose); display:flex; align-items:center;
+      justify-content:space-between; padding:0 32px; height:56px;
+      position:sticky; top:0; z-index:100;
+    }
+    .nav-logo { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.4rem; color:#fff; }
+    .nav-logo span { color:var(--gold); }
+    .nav-links { display:flex; gap:4px; list-style:none; }
+    .nav-links a {
+      color:#fff; text-decoration:none; font-size:0.85rem; font-weight:500;
+      padding:6px 16px; border-radius:100px; border:2px solid transparent; transition:0.2s;
+    }
+    .nav-links a:hover { background:rgba(255,255,255,0.18); border-color:rgba(255,255,255,0.4); }
+    .nav-links a.active { background:rgba(255,255,255,0.18); border-color:rgba(255,255,255,0.4); }
+
+    .hero {
+      text-align:center; padding:64px 24px 48px;
+      background:linear-gradient(160deg, var(--blush) 0%, var(--petal) 60%);
+    }
+    .hero-eyebrow { font-size:0.75rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--rose); margin-bottom:16px; }
+    .hero h1 { font-family:'Cormorant Garamond',serif; font-size:clamp(2.4rem,6vw,4.5rem); line-height:1.08; margin-bottom:20px; }
+    .hero h1 em { font-style:italic; color:var(--rose); }
+    .hero p { max-width:480px; margin:0 auto 32px; color:var(--muted); font-size:1rem; line-height:1.7; }
+    .btn {
+      display:inline-block; background:var(--rose); color:#fff;
+      padding:12px 32px; border-radius:100px; font-weight:500;
+      font-size:0.9rem; border:none; cursor:pointer; text-decoration:none; transition:0.2s;
+    }
+    .btn:hover { background:#a82d3e; transform:translateY(-2px); }
+    .btn-outline { background:#fff; color:var(--rose); }
+    .btn-outline:hover { background:var(--blush); }
+    .hearts { font-size:1.8rem; margin-top:40px; letter-spacing:10px; opacity:0.5; }
+
+    .section { padding:48px 28px; max-width:1080px; margin:0 auto; }
+    .section-title { font-family:'Cormorant Garamond',serif; font-size:1.9rem; margin-bottom:4px; }
+    .section-sub { color:var(--muted); font-size:0.88rem; margin-bottom:28px; }
+    .grid-4 { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:20px; }
+    .card {
+      background:#fff; border-radius:14px; overflow:hidden;
+      box-shadow:0 2px 10px rgba(192,57,75,0.07);
+      transition:transform 0.2s,box-shadow 0.2s; cursor:pointer;
+    }
+    .card:hover { transform:translateY(-5px); box-shadow:0 8px 24px rgba(192,57,75,0.14); }
+    .card-emoji {
+      height:140px; display:flex; align-items:center; justify-content:center;
+      font-size:4.5rem; background:linear-gradient(135deg,var(--blush),#fff);
+    }
+    .card-body { padding:14px 16px 18px; }
+    .card-tag { font-size:0.68rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--rose); margin-bottom:4px; }
+    .card-name { font-family:'Cormorant Garamond',serif; font-size:1.15rem; margin-bottom:4px; }
+    .card-price { font-size:0.95rem; font-weight:600; color:var(--rose); }
+    .old { font-size:0.78rem; color:var(--muted); text-decoration:line-through; margin-right:6px; }
+
+    .banner { background:var(--rose); color:#fff; text-align:center; padding:40px 24px; }
+    .banner p:first-child { font-family:'Cormorant Garamond',serif; font-size:1.7rem; font-style:italic; margin-bottom:8px; }
+    .banner p:nth-child(2) { opacity:0.85; font-size:0.88rem; margin-bottom:20px; }
+
+    footer { background:var(--ink); color:rgba(255,255,255,0.45); text-align:center; padding:22px 24px; font-size:0.8rem; line-height:1.8; }
+    footer strong { color:#fff; }
+    .author { color:var(--gold); font-weight:500; }
+
+    @media(max-width:768px) {
+      nav { padding:0 14px; }
+      .nav-logo { font-size:1.15rem; }
+      .nav-links a { padding:5px 10px; font-size:0.78rem; }
+      .section { padding:36px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Amor <span>em Flor</span> 🌹</div>
+  <ul class="nav-links">
+    <li><a href="inicio.html" class="active">Início</a></li>
+    <li><a href="produtos.html">Produtos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <p class="hero-eyebrow">✦ Dia dos Namorados · 12 de Junho ✦</p>
+  <h1>Presentes que falam<br/>com o <em>coração</em></h1>
+  <p>Escolha com cuidado. Entregamos a emoção que a sua pessoa merece — em cada detalhe, em cada embrulho.</p>
+  <a href="produtos.html" class="btn">Ver presentes →</a>
+  <div class="hearts">♥ ♡ ♥ ♡ ♥</div>
+</section>
+
+<section class="section">
+  <p class="section-title">Mais desejados</p>
+  <p class="section-sub">Os favoritos da temporada — escolhidos com amor</p>
+  <div class="grid-4">
+    <div class="card">
+      <div class="card-emoji">💐</div>
+      <div class="card-body">
+        <p class="card-tag">Flores</p>
+        <p class="card-name">Buquê Romântico</p>
+        <p class="card-price"><span class="old">R$ 199</span>R$ 149</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-emoji">🍫</div>
+      <div class="card-body">
+        <p class="card-tag">Doces</p>
+        <p class="card-name">Caixa de Chocolates</p>
+        <p class="card-price">R$ 89</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-emoji">📿</div>
+      <div class="card-body">
+        <p class="card-tag">Joias</p>
+        <p class="card-name">Colar Coração</p>
+        <p class="card-price"><span class="old">R$ 320</span>R$ 249</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-emoji">🧸</div>
+      <div class="card-body">
+        <p class="card-tag">Pelúcia</p>
+        <p class="card-name">Urso Gigante</p>
+        <p class="card-price">R$ 119</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="banner">
+  <p>Frete grátis para compras acima de R$ 200</p>
+  <p>Entregamos embalado com carinho, pronto para surpreender</p>
+  <a href="produtos.html" class="btn btn-outline">Aproveitar oferta</a>
+</div>
+
+<footer>
+  <strong>Amor em Flor</strong> · Todos os direitos reservados © 2025 · Feito com ♥<br/>
+  <span class="author">Aurelio Castellar-ucb</span>
+</footer>
+
+</body>
+</html>
